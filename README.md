@@ -28,7 +28,7 @@ Two independent channels. If one fails, the other still works.
 ### 1. Clone and configure
 
 ```bash
-git clone <repo-url> ClaudeTether
+git clone https://github.com/alexyan0431/ClaudeTether.git
 cd ClaudeTether
 cp config.example.json config.json
 ```
