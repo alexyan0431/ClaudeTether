@@ -1,0 +1,98 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(curl -s -L \"https://docs.anthropic.com/en/docs/claude-code/hooks\")",
+      "Bash(curl -s -L \"https://code.claude.com/docs/en/hooks\")",
+      "Bash(sed 's/\"text\":\"//g')",
+      "Bash(sed 's/\"$//g')",
+      "Bash(grep -oE '\\\\{[^{}]{0,500}hook[^{}]{0,500}\\\\}' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(grep -oE '\\\\{[^{}]{0,1000}\\(PreToolUse|PostToolUse|hook_event|event_type|Stop|AskUser|Notification\\)[^{}]{0,1000}\\\\}' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(grep -oE '\\\\{[^{}]{0,2000}\\(pretooluse-input|posttooluse-input|stop-input|notification-input|subagentstop-input|stopfailure-input|posttoolusefailure-input|configuration|schema|settings\\\\.json|environment|stdin|exit_code|decision.control\\)[^{}]{0,2000}\\\\}' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(grep -oE 'slug[^,]{1,100}' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(grep -oE 'matcher|command|type|handler|hook_location|settings\\\\.json|\\\\.claude[/\\\\\\\\]hooks|hook_event_name|tool_name|session_id|tool_input|tool_output|stdin|CLAUDE_CODE' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(grep -oE '\\\\{[^{}]{0,3000}\\(matcher|handler|hook_event_name\\)[^{}]{0,3000}\\\\}' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(grep -oE 'hook_event_name[^<]{0,200}' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(grep -oE '_jsx\\\\\\(_components\\\\.\\(p|pre|code|h[1-6]|li|td|th|span|strong|em\\),[^\\)]*\\\\{[^}]*children:[^}]*\\\\}' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(sed 's/\\\\\\\\\\\\\\\\n/ /g')",
+      "Bash(sed 's/children: *//g')",
+      "Bash(sed 's/\\\\\\\\\\\\\"/\"/g')",
+      "Bash(grep -oE '\"children\":\"[^\"]{20,}\"' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(sed 's/\"children\":\"//g')",
+      "Bash(grep -oE 'children: \\\\\\\\\"[^\\\\\\\\]{20,}\\\\\\\\\"' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(sed 's/\\\\\\\\\"//g')",
+      "Bash(grep -oE 'children: \\\\\\\\\"[^\\\\\\\\]{10,}\\\\\\\\\"' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(grep -oE '&quot;[^&]+&quot;:\\\\\\\\s*&quot;[^&]+&quot;' \"C:\\\\Users\\\\32769\\\\.claude\\\\projects\\\\D--hobbies-ClaudeTether\\\\cca33e39-70fe-43b8-a76e-f3863c2dd2ea\\\\tool-results\\\\bk2sfv5k8.txt\")",
+      "Bash(curl -s \"https://mintlify.com/api/docs/clausecode/en/hooks\")",
+      "Bash(curl -s \"https://docs.anthropic.com/en/docs/claude-code/hooks.mdx\")",
+      "Bash(npm --version)",
+      "Bash(echo '{\"hook_event_name\":\"Stop\",\"session_id\":\"test1234abcd\",\"cwd\":\"D:\\\\\\\\projects\\\\\\\\myapp\",\"last_assistant_message\":\"Refactored the auth module. Changed 3 files.\",\"stop_hook_active\":false}')",
+      "Bash(node \"D:\\\\hobbies\\\\ClaudeTether\\\\src\\\\notify.mjs\")",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(node *)",
+      "PowerShell(powershell -ExecutionPolicy Bypass -File \"D:\\\\hobbies\\\\ClaudeTether\\\\src\\\\toast.ps1\" -Title \"ClaudeTether Test\" -Body \"If you see this, desktop notifications work!\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"D:\\\\hobbies\\\\ClaudeTether\\\\src\\\\toast-notify.ps1\")",
+      "Skill(update-config)",
+      "Bash(echo '{\"hook_event_name\":\"Stop\",\"session_id\":\"debug-test\",\"cwd\":\"D:\\\\\\\\hobbies\\\\\\\\ClaudeTether\",\"last_assistant_message\":\"Debug test message\",\"stop_hook_active\":false}')",
+      "PowerShell('{\"hook_event_name\":\"Stop\",\"session_id\":\"debug-test\",\"cwd\":\"D:\\\\hobbies\\\\ClaudeTether\",\"last_assistant_message\":\"Debug test - verify toast works\",\"stop_hook_active\":false}' | powershell -ExecutionPolicy Bypass -File \"D:\\\\hobbies\\\\ClaudeTether\\\\src\\\\toast-notify.ps1\" 2>&1)",
+      "Bash(echo '{\"hook_event_name\":\"Stop\",\"session_id\":\"debug-test\",\"cwd\":\"D:\\\\\\\\\\\\\\\\hobbies\\\\\\\\\\\\\\\\ClaudeTether\",\"last_assistant_message\":\"Debug test\",\"stop_hook_active\":false}')",
+      "PowerShell(cmd.exe /c \"node --version\")",
+      "Bash(echo '{\"hook_event_name\":\"Stop\",\"session_id\":\"utf8-test\",\"cwd\":\"D:\\\\\\\\hobbies\\\\\\\\ClaudeTether\",\"last_assistant_message\":\"测试中文编码：所有修复已完成，退出通知正常\",\"stop_hook_active\":false}')",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "D:\\hobbies\\ClaudeTether\\src\\toast-notify.ps1",
+            "shell": "powershell"
+          },
+          {
+            "type": "command",
+            "command": "node D:\\hobbies\\ClaudeTether\\src\\notify.mjs",
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "D:\\hobbies\\ClaudeTether\\src\\toast-notify.ps1",
+            "shell": "powershell"
+          },
+          {
+            "type": "command",
+            "command": "node D:\\hobbies\\ClaudeTether\\src\\notify.mjs",
+            "shell": "powershell"
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "D:\\hobbies\\ClaudeTether\\src\\toast-notify.ps1",
+            "shell": "powershell",
+            "async": true
+          },
+          {
+            "type": "command",
+            "command": "node D:\\hobbies\\ClaudeTether\\src\\notify.mjs",
+            "shell": "powershell",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

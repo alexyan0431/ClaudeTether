@@ -1,0 +1,7 @@
+{
+  "name": "claudetether",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Push Claude Code task events to Feishu via webhook",
+  "type": "module"
+}

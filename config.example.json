@@ -1,0 +1,11 @@
+{
+  "feishu": {
+    "webhook_url": "https://open.feishu.cn/open-apis/bot/v2/hook/YOUR_HOOK_ID",
+    "secret": ""
+  },
+  "notification_types": {
+    "permission_prompt": true,
+    "idle_prompt": true,
+    "auth_success": false
+  }
+}
